@@ -1,0 +1,204 @@
+<html>
+    <head>
+    <title>PERSONAL PORTFOLIO</title>
+    <link rel="stylesheet" type="text/css" href="index.css">
+    <script src="https://kit.fontawesome.com/558e23d254.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <div id="header">
+            <div class="container">
+                <nav>
+                <img src="logo.png" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+                </nav>
+                <div class="header-text">
+                    <p>Web Designer</p>
+                    <h1>Hi, I'm <span>Yash Goel</span><br>From Ferozepur(Pb)</h1>
+                </div>
+            </div>
+        </div>
+        <!----------------about----------->
+        <div id="about">
+            <div class="container">
+                <div class="row">
+                    <div class="about-col-1">
+                        <img src="user2.jpg">
+                    </div>
+                    <div class="about-col-2">
+                        <h1 class="sub-title">About me</h1>
+                        <p>I have started my journey as a Web designer 2-3 months ago.It's have been three months i am learning Web designing
+                           and currently learning Web development.I had made upto 15 designs just by using HTML,CSS,JS and many more languages.
+                           It's have been a very good experience for me. I have done photoshop also and many more. 
+                        </p>
+                        <div class="tab-titles">
+                            <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                            <p class="tab-links" onclick="opentab('education')">Education</p>
+                            <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        </div>
+                        <div class="tab-contents active-tab" id="skills">
+                            <ul>
+                                <li><span>UI/UX</span><br>Designing Web</li>
+                                <li><span>Web Development</span><br>Web Development</li>
+                                
+                            </ul>
+                        </div>
+                        
+                        <div class="tab-contents" id="education">
+                            <ul>
+                                <li><span>2022</span><br>BTECH(C.S.E)</li>
+                                <li><span>2023</span><br>Web Development</li>
+                                
+                            </ul>
+                        </div>
+                            
+                        <div class="tab-contents" id="experience">
+                            <ul>
+                                <li><span>2023- Web design</span><br> training at Computer coaching center.</li>
+                                <li><span>2021-2022</span><br>Done C and C++ language</li> 
+                            </ul>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!----------services----------->
+        <div id="services">
+            <div class="container">
+                <h1 class="sub-title">My Services</h1>
+                <div class="services-list">
+                    <div>
+                        <i class="fas fa-code"></i>
+                        <h2>Web Design</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                        Tempore, itaque? Consequuntur provident laboriosam veniam et rerum atque, dolor quam ipsam reprehenderit cumque nihil quos.
+                        </p>
+                        <a href="#">Learn More</a>
+                    </div>
+                    <div>
+                        <i class="fas fa-crop-alt"></i>
+                        <h2>UI/UX Design</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                        Tempore, itaque? Consequuntur provident laboriosam veniam et rerum atque, dolor quam ipsam reprehenderit cumque nihil quos.
+                        </p>
+                        <a href="#">Learn More</a>
+                    </div>
+                    <div>
+                        <i class="fab fa-app-store"></i>
+                        <h2>App Design</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                        Tempore, itaque? Consequuntur provident laboriosam veniam et rerum atque, dolor quam ipsam reprehenderit cumque nihil quos.
+                        </p>
+                        <a href="#">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+<!----------------------------------------------------PORTFOLIO SECTION--------------------------------------->
+           <div id="Portfolio">
+            <div class="container">
+                <h1 class="sub-title">My Work</h1>
+                <div class="work-list">
+                    <div class="work">
+                        <img src="work-1.png">
+                        <div class="layer">
+                            <h3>Social Media App</h3>
+                            <p><h3>This app connects you to the talented people around the world.
+                            Download it from play store.</h3></p>
+                            <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="work">
+                        <img src="work-2.png">
+                        <div class="layer">
+                            <h3>Music App</h3>
+                            <p><h3>This app connects you to the talented people around the world.
+                            Download it from play store.</h3></p>
+                            <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="work">
+                        <img src="work-3.png">
+                        <div class="layer">
+                            <h3>Online Shopping App</h3>
+                            <p><h3>This app connects you to the talented people around the world.
+                            Download it from play store.</h3></p>
+                            <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" class="btn">See More</a>
+            </div>
+           </div>
+  <!---------------------------CONTACT------->
+  <div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fas fa-paper-plane"></i> yashgoel351@gmail.com</p>
+                <p><i class="fas fa-phone-square-alt"></i>7889044416</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com/"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.twitter.com/"><i class="fab fa-twitter-square"></i></a>
+                    <a href="https://www.instagram.com/webg.oel/"><i class="fab fa-instagram"></i></a>
+                    <a href="http://linkedin.com/in/yash-goel-411a39286"><i class="fab fa-linkedin"></i></a>
+                </div>
+                <a href="my-cv.pdf" class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right1">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+            </div>    
+        </div>
+    </div>
+    <div class="copyright">
+        <p>copyright <i class="fa-regular fa-copyright"></i> Yash. Made with <i class="fas fa-heart"></i> Easy Tutorials </p>
+    </div>
+  </div>         
+        <script>
+            var tablinks = document.getElementsByClassName("tab-links");
+            var tabcontents = document.getElementsByClassName("tab-contents");
+
+            function opentab(tabname)
+            {
+                for(tablink of tablinks)
+                {
+                    tablink.classlist.remove("active-link");
+                }
+                for(tabcontent of tabcontents)
+                {
+                    tabcontent.classlist.remove("active-tab");
+                }
+                event.currentTarget.classlist.add("active-link");
+                document.getElementById(tabname).classlist.add("active-tab")
+            }
+        </script>
+        <script>
+
+             var sidemenu = document.getElementById("sidemenu");
+
+             function openmenu(){
+                          sidemenu.style.right = "0";
+             }
+             
+             function closemenu(){
+                          sidemenu.style.right = "-200px";
+             }
+        </script>
+    </body>
+</html>
